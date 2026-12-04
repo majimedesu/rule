@@ -10,6 +10,17 @@ https://raw.githubusercontent.com/majimedesu/rule/main/shadowrocket/lazy-dns.con
 首页全局路由选择“配置”，选择自己已有的可用节点，断开后重新连接。
 本文件没有节点、订阅密钥或个人设备凭据，不能单独提供代理服务。
 
+## 2026-12-04 服务分组更新
+
+已补充原项目 lazy_group.conf 中的 17 个服务分组和 6 个地区节点组。
+微软服务、苹果服务、哔哩哔哩、谷歌、AI、YouTube、Netflix、TikTok、游戏平台等可分别选择线路。
+更新并使用配置后，可在首页下拉打开分组，或进入配置 ⓘ → 代理分组。
+默认分流方向保持上一个版本：微软走当前代理，苹果与哔哩哔哩直连；可按需要手动切换。
+地区组根据节点名称筛选，某地区组为空时应使用 PROXY（首页当前节点）或检查自己订阅的节点命名。
+原有 34 个规则集均保留，DNS 加固和三个检测域名的优先代理规则也保留。
+服务单独选择地区节点时，默认 DNS-over-PROXY 仍使用首页当前节点；不保证每个服务的 DNS 出口都与其分组节点完全一致。
+分组来源：https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/lazy_group.conf
+
 ## 本次修正
 
 - browserleaks.com、browserleaks.net、browserleaks.org 及其子域名在规则最前面明确走代理，覆盖远程 China.list 的主站直连条目。
